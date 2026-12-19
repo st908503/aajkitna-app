@@ -8,7 +8,7 @@ Status vocabulary: **Not started**, **In progress**, **Implemented — unverifie
 | Primary market validation | Deferred (approved) | 2026-12-19 IST | Interviews and hands-on competitor validation deferred to a Day 5 checkpoint. No primary interviews or hands-on testing have been performed. |
 | Formal name and trademark clearance | Not started | — | Working name AajKitna only; trademark and domain availability are unverified. |
 | Pricing and willingness to pay | Not started | — | ₹199/₹399 one-time Pro prices are unverified commercial hypotheses, not forecasts. |
-| Day 1 — repository and conventions | Implemented — unverified | 2026-12-19 IST | Required documentation and `.gitignore` created; repository/document checks completed. Pending ChatGPT/developer review before Verified. |
+| Day 1 — repository and conventions | Verified | 2026-12-19 IST | Product-manager review accepted all 12 Day 1 acceptance criteria. Documentation-only repository foundation and verification evidence confirmed. |
 | Days 2–90 | Not started | — | No application code, dependencies, accounts, services, or deployments are authorized by Day 1. |
 
 ## Current blockers and deferred decisions
