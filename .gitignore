@@ -1,0 +1,24 @@
+# Operating system and editor files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Local secrets and environment configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.keystore
+*.jks
+
+# Future JavaScript/Expo and Android generated files
+node_modules/
+.expo/
+dist/
+coverage/
+android/.gradle/
+android/app/build/
+*.apk
+*.aab
