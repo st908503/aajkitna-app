@@ -9,10 +9,17 @@ Status vocabulary: **Not started**, **In progress**, **Implemented — unverifie
 | Formal name and trademark clearance | Not started | — | Working name AajKitna only; trademark and domain availability are unverified. |
 | Pricing and willingness to pay | Not started | — | ₹199/₹399 one-time Pro prices are unverified commercial hypotheses, not forecasts. |
 | Day 1 — repository and conventions | Verified | 2026-12-19 IST | Product-manager review accepted all 12 Day 1 acceptance criteria. Documentation-only repository foundation and verification evidence confirmed. |
-| Day 2 — Expo + TypeScript | Implemented — unverified | 2026-12-19 IST | Expo SDK 58 blank TypeScript foundation completed with Node 24.24.0, strict type check, Expo compatibility/config checks and Android JavaScript export. Pending product-manager review. Native Android compilation remains deferred to Day 3. |
+| Day 2 — Expo + TypeScript | Verified | 2026-12-19 IST | Product-manager review accepted all 15 Day 2 acceptance criteria for the approved foundation scope. SDK 58, strict type checking, Expo compatibility/configuration checks and Android JavaScript export are verified. Native Android verification remains Day 3 work. |
 | Days 3–90 | Not started | — | No Day 3 or later work is authorized. |
 
 ## Current blockers and deferred decisions
 
-- SQLCipher/SQLite encryption implementation, Expo SDK version, Android minimum version, backup encryption design and authentication/app-lock policy are intentionally deferred.
+- SQLCipher/SQLite encryption implementation, backup encryption design and authentication/app-lock policy are intentionally deferred. Expo SDK 58 and its documented Android API baseline are recorded in ADR-0001; native Android verification remains AND-001.
 - Day 5 primary validation is a checkpoint; its exact execution requires an approved Day 5 scope.
+
+## Open risks
+
+- **SEC-001 — accepted temporarily for local development only:** `minimatch@10.2.6` is transitive through `@expo/fingerprint`; advisories are GHSA-g3hv-75wg-m249 / CVE-2026-118764 and GHSA-c859-jr93-m5j4 / CVE-2026-140006. Recheck on Day 7 and during Day 53 security review. Production release requires separate risk resolution or an explicitly approved, evidence-based risk decision.
+- **ENV-001:** Establish an independently managed and reproducible Node.js environment during Day 3.
+- **LIC-001:** Complete distributed-dependency licensing review before production release.
+- **AND-001:** Native Android build, manifest, runtime and device compatibility verification is pending Day 3.

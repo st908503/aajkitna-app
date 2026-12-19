@@ -1,7 +1,7 @@
 # AajKitna — 90-Day Android Release Roadmap & Progress Tracker
 
 **Working name:** AajKitna (name/trademark/domain verification pending)
-**Status:** Days 0–1 verified. The tracker remains authoritative for Days 1–90.
+**Status:** Days 0–2 verified. The tracker remains authoritative for Days 1–90.
 **Target:** Day 90 public Android release, conditional on security gates, tester eligibility and Google Play review. Start date is not yet agreed. Day 0 is planning; Days 1–90 are relative calendar days.
 **Capacity:** One developer, approximately 15–20 hours/week (2–3 hours/day on average); normal work commitments, ChatGPT Plus/Codex usage limits, and external approvals can delay this plan. Treat days as deliverables, not hard deadlines.
 
@@ -37,7 +37,7 @@ Statuses: **Not started**, **In progress**, **Implemented — unverified**, **Ve
 
 | Completed and verified | In progress | Blocked | Remaining | Verified daily milestones |
 |---:|---:|---:|---:|---:|
-| 2 | 0 | 0 | 89 | 2/91 (2.2%) |
+| 3 | 0 | 0 | 88 | 3/91 (3.3%) |
 
 ## Daily milestone tracker
 
@@ -45,7 +45,7 @@ Statuses: **Not started**, **In progress**, **Implemented — unverified**, **Ve
 |---:|---|---|---|---|
 | 0 | Product discovery and approval | Approve working name, PRD, scope, release gates, target audience and budget; document competitor feedback; no implementation. | Verified | 2026-12-19 IST — PRD v0.2/product strategy approved; primary validation deferred to Day 5; no implementation. |
 | 1 | Repository and conventions | Initialize Git if necessary; create AGENTS.md, PLANS.md, ROADMAP.md, PROGRESS.md, HANDOFF.md; document approved scope. | Verified | 2026-12-19 IST — documentation-only foundation accepted by product-manager review; all 12 Day 1 acceptance criteria verified. |
-| 2 | Expo + TypeScript | Create project; verify pinned compatible packages, strict TS and Android target API requirement. | Implemented — unverified | 2026-12-19 IST — SDK 58 blank TypeScript foundation, strict type check, Expo compatibility/config checks and Android JavaScript export completed; pending product-manager review. |
+| 2 | Expo + TypeScript | Create project; verify pinned compatible packages, strict TS and Android target API requirement. | Verified | 2026-12-19 IST — product-manager review accepted all 15 Day 2 acceptance criteria for the approved foundation scope. Open SEC-001, ENV-001, LIC-001 and AND-001 risks remain tracked. |
 | 3 | Build environment | Run app on a real device; establish Android development build, build commands and debug/release separation. | Not started | — |
 | 4 | Design system | Tokens, typography, responsive spacing, dark theme, reusable controls; accessibility baseline. | Not started | — |
 | 5 | Navigation and store setup | Navigation skeleton and demo data; begin Play developer account verification, recruit 15–20 testers. | Not started | — |
