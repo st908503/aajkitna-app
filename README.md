@@ -24,7 +24,7 @@ npx expo start --dev-client
 
 The generated `android/` directory and its artifacts are intentionally ignored under Expo Continuous Native Generation. Re-run prebuild when native dependencies or app configuration change; do not manually edit generated native files without an approved exception.
 
-Use `npx expo run:android --device` only after an authorised physical Android device is connected and detected by ADB. Do not use the local emulator for this project. The Day 3 debug APK is not production-signed and may rely on Metro; it does not prove production offline behavior or production permission posture.
+The existing authorised emulator was used for the Day 3 development-build smoke test; do not create or use an additional emulator. Physical-device verification is deferred (approved) to Day 8. The Day 3 debug APK is not production-signed and may rely on Metro; it does not prove production offline behavior or production permission posture.
 
 ## Documentation
 

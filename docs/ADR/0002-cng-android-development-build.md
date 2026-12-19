@@ -28,7 +28,7 @@ CNG preserves app configuration as the source of truth and avoids permanent manu
 - Re-run prebuild after native dependency/app-config changes; do not use destructive regeneration over unreviewed native changes.
 - Reproducible commands are documented in `README.md` with the explicit Node 24 PATH and JDK 17 `JAVA_HOME`.
 - Debug builds use the generated debug keystore only; production signing, AAB creation and deployment are forbidden by this milestone.
-- Physical-device installation requires an authorised device. The detected emulator is not used due to resource constraints.
+- The approved existing emulator was used for Day 3 smoke testing without creating a new emulator. Physical-device verification is deferred (approved) to Day 8.
 
 ## Environment incident and remediation
 
@@ -47,4 +47,4 @@ SEC-001 remains: `minimatch@10.2.6` is transitive through `@expo/fingerprint` an
 - `npm run typecheck` passed; `npx expo install --check` reported dependencies up to date; `npx expo-doctor` passed 20/20.
 - CNG generation completed and `./gradlew assembleDebug` succeeded in 6m58s.
 - The actual APK reports `com.aajkitna.dev`, version code 1/name 0.0.1, min SDK 24, target SDK 36, compile SDK 37 and debuggable true.
-- No authorised physical device was connected; APK installation, Metro, reload, lifecycle and launch smoke testing remain pending.
+- Existing-emulator smoke testing verified installed package metadata, Metro bundle loading/reload, welcome-screen visibility, background/foreground transition and no observed startup crash. Physical-device verification is deferred (approved) to Day 8.
