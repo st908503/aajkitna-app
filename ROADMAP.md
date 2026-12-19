@@ -1,7 +1,7 @@
 # AajKitna — 90-Day Android Release Roadmap & Progress Tracker
 
 **Working name:** AajKitna (name/trademark/domain verification pending)
-**Status:** Days 0–2 verified. The tracker remains authoritative for Days 1–90.
+**Status:** Days 0–3 verified. The tracker remains authoritative for Days 1–90.
 **Target:** Day 90 public Android release, conditional on security gates, tester eligibility and Google Play review. Start date is not yet agreed. Day 0 is planning; Days 1–90 are relative calendar days.
 **Capacity:** One developer, approximately 15–20 hours/week (2–3 hours/day on average); normal work commitments, ChatGPT Plus/Codex usage limits, and external approvals can delay this plan. Treat days as deliverables, not hard deadlines.
 
@@ -37,7 +37,7 @@ Statuses: **Not started**, **In progress**, **Implemented — unverified**, **Ve
 
 | Completed and verified | In progress | Blocked | Remaining | Verified daily milestones |
 |---:|---:|---:|---:|---:|
-| 3 | 0 | 0 | 88 | 3/91 (3.3%) |
+| 4 | 0 | 0 | 87 | 4/91 (4.4%) |
 
 ## Daily milestone tracker
 
@@ -46,12 +46,12 @@ Statuses: **Not started**, **In progress**, **Implemented — unverified**, **Ve
 | 0 | Product discovery and approval | Approve working name, PRD, scope, release gates, target audience and budget; document competitor feedback; no implementation. | Verified | 2026-12-19 IST — PRD v0.2/product strategy approved; primary validation deferred to Day 5; no implementation. |
 | 1 | Repository and conventions | Initialize Git if necessary; create AGENTS.md, PLANS.md, ROADMAP.md, PROGRESS.md, HANDOFF.md; document approved scope. | Verified | 2026-12-19 IST — documentation-only foundation accepted by product-manager review; all 12 Day 1 acceptance criteria verified. |
 | 2 | Expo + TypeScript | Create project; verify pinned compatible packages, strict TS and Android target API requirement. | Verified | 2026-12-19 IST — product-manager review accepted all 15 Day 2 acceptance criteria for the approved foundation scope. Open SEC-001, ENV-001, LIC-001 and AND-001 risks remain tracked. |
-| 3 | Build environment | Run app on a real device; establish Android development build, build commands and debug/release separation. | Implemented — unverified | 2026-12-19 IST — independent Node 24.24.0, Expo Dev Client, CNG Android generation, local debug APK compilation and APK inspection completed. No authorised physical device was available; installation/smoke testing remains pending review. |
+| 3 | Build environment | Run app on a real device; establish Android development build, build commands and debug/release separation. | Verified | 2026-12-19 IST — product-manager review accepted all 15 revised Day 3 acceptance criteria: independent runtime, CNG debug build/APK evidence, environment remediation and approved existing-emulator smoke evidence. Emulator evidence is not physical-device or production verification. |
 | 4 | Design system | Tokens, typography, responsive spacing, dark theme, reusable controls; accessibility baseline. | Not started | — |
 | 5 | Navigation and store setup | Navigation skeleton and demo data; begin Play developer account verification, recruit 15–20 testers. | Not started | — |
 | 6 | Data model and threat model | ADR for money/date model, ledger invariants, data flow, assets, threats, mitigations and privacy. | Not started | — |
 | 7 | CI and test harness | Lint, typecheck, unit tests, component tests and CI; record actual outputs. | Not started | — |
-| 8 | Encrypted local storage spike | Verify SQLCipher native build and Android Keystore-backed key strategy; inspect database for plaintext. | Not started | — |
+| 8 | Encrypted local storage spike | Verify SQLCipher native build and Android Keystore-backed key strategy; inspect database for plaintext. Also complete the approved deferred physical-device verification from Day 3. | Not started | — |
 | 9 | Database schema and migrations | Define account, transaction, commitment, pay cycle, reserve and goal schema; transactional migrations. | Not started | — |
 | 10 | Repository layer | Typed repository interfaces, parameterized queries, transactions, fixtures and integration tests. | Not started | — |
 | 11 | Money primitives | Integer paise, validated amounts, formatting, rounding; test overflow and invalid input. | Not started | — |

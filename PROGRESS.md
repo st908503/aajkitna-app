@@ -10,7 +10,7 @@ Status vocabulary: **Not started**, **In progress**, **Implemented — unverifie
 | Pricing and willingness to pay | Not started | — | ₹199/₹399 one-time Pro prices are unverified commercial hypotheses, not forecasts. |
 | Day 1 — repository and conventions | Verified | 2026-12-19 IST | Product-manager review accepted all 12 Day 1 acceptance criteria. Documentation-only repository foundation and verification evidence confirmed. |
 | Day 2 — Expo + TypeScript | Verified | 2026-12-19 IST | Product-manager review accepted all 15 Day 2 acceptance criteria for the approved foundation scope. SDK 58, strict type checking, Expo compatibility/configuration checks and Android JavaScript export are verified. Native Android verification remains Day 3 work. |
-| Day 3 — local Android development build | Implemented — unverified | 2026-12-19 IST | Independent Node 24.24.0 verified; Expo Dev Client installed; CNG Android project generated; local debug APK compiled and inspected. Approved existing-emulator smoke test passed: installed app, Metro bundle loading/reload, welcome screen, foreground transition and no observed startup crash. Physical-device verification is deferred (approved) to Day 8. |
+| Day 3 — local Android development build | Verified | 2026-12-19 IST | Product-manager review accepted all 15 revised Day 3 acceptance criteria. Independent Node 24.24.0, environment remediation, CNG debug build/APK inspection and approved existing-emulator smoke evidence are verified. Emulator evidence does not constitute physical-device or production verification; physical-device verification remains Deferred (approved) to Day 8. |
 | Days 4–90 | Not started | — | No Day 4 or later work is authorized. |
 
 ## Current blockers and deferred decisions
