@@ -10,7 +10,8 @@ Status vocabulary: **Not started**, **In progress**, **Implemented — unverifie
 | Pricing and willingness to pay | Not started | — | ₹199/₹399 one-time Pro prices are unverified commercial hypotheses, not forecasts. |
 | Day 1 — repository and conventions | Verified | 2026-12-19 IST | Product-manager review accepted all 12 Day 1 acceptance criteria. Documentation-only repository foundation and verification evidence confirmed. |
 | Day 2 — Expo + TypeScript | Verified | 2026-12-19 IST | Product-manager review accepted all 15 Day 2 acceptance criteria for the approved foundation scope. SDK 58, strict type checking, Expo compatibility/configuration checks and Android JavaScript export are verified. Native Android verification remains Day 3 work. |
-| Days 3–90 | Not started | — | No Day 3 or later work is authorized. |
+| Day 3 — local Android development build | Implemented — unverified | 2026-12-19 IST | Independent Node 24.24.0 verified; Expo Dev Client installed; CNG Android project generated; local debug APK compiled and inspected. Physical-device installation and smoke testing are pending because only an emulator was detected and was not used. |
+| Days 4–90 | Not started | — | No Day 4 or later work is authorized. |
 
 ## Current blockers and deferred decisions
 
@@ -20,6 +21,6 @@ Status vocabulary: **Not started**, **In progress**, **Implemented — unverifie
 ## Open risks
 
 - **SEC-001 — accepted temporarily for local development only:** `minimatch@10.2.6` is transitive through `@expo/fingerprint`; advisories are GHSA-g3hv-75wg-m249 / CVE-2026-118764 and GHSA-c859-jr93-m5j4 / CVE-2026-140006. Recheck on Day 7 and during Day 53 security review. Production release requires separate risk resolution or an explicitly approved, evidence-based risk decision.
-- **ENV-001:** Establish an independently managed and reproducible Node.js environment during Day 3.
+- **ENV-001 — resolved:** Independently managed keg-only Homebrew Node 24.24.0 was established and verified for AajKitna. The global Node 25 linkage incident was remediated by an approved targeted upgrade to Node 26.15.1; old kegs were preserved.
 - **LIC-001:** Complete distributed-dependency licensing review before production release.
-- **AND-001:** Native Android build, manifest, runtime and device compatibility verification is pending Day 3.
+- **AND-001 — partially resolved:** Native Android debug compilation, generated manifest and APK metadata verification are complete. Physical-device install, launch, Metro, reload, lifecycle and crash smoke checks remain pending an authorised device.

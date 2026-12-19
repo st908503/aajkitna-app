@@ -4,19 +4,27 @@ AajKitna is an Android-first, offline-first personal finance planning applicatio
 
 ## Project status
 
-Day 2 Expo and TypeScript foundation is implemented pending review. The project contains only a minimal technical welcome screen; it does not contain financial data, business logic, navigation, persistence, analytics, or backend integration.
+Day 3 local Android development-build foundation is implemented pending review. The project contains only a minimal technical welcome screen; it does not contain financial data, business logic, navigation, persistence, analytics, or backend integration.
 
 ## Development runtime
 
-Use Node.js `24.24.0` for this project, as specified by [`.nvmrc`](.nvmrc). The verified Day 2 toolchain is npm `11.8.0`, Expo SDK 58 (`expo@58.1.4`), React `19.3.0`, React Native `0.88.2`, and TypeScript `6.0.3`.
+Use Node.js `24.24.0` for this project, as specified by [`.nvmrc`](.nvmrc). Day 3 verified the independent keg-only runtime at `/opt/homebrew/opt/node@24/bin`; do not use the global Node runtime for AajKitna commands. The verified toolchain is npm `11.21.3`, Expo SDK 58 (`expo@58.1.4`), React `19.3.0`, React Native `0.88.2`, TypeScript `6.0.3`, Expo Dev Client `58.0.23`, and Zulu JDK `17.0.18`.
 
 ```sh
+export PATH="/opt/homebrew/opt/node@24/bin:$PATH"
+export JAVA_HOME="/Library/Java/JavaVirtualMachines/zulu-17.jdk/Contents/Home"
+
 npm install
 npm run typecheck
-npx expo start
+npx expo install --check
+npx expo prebuild --platform android --no-install
+(cd android && ./gradlew assembleDebug)
+npx expo start --dev-client
 ```
 
-No native Android build has been performed or verified at Day 2.
+The generated `android/` directory and its artifacts are intentionally ignored under Expo Continuous Native Generation. Re-run prebuild when native dependencies or app configuration change; do not manually edit generated native files without an approved exception.
+
+Use `npx expo run:android --device` only after an authorised physical Android device is connected and detected by ADB. Do not use the local emulator for this project. The Day 3 debug APK is not production-signed and may rely on Metro; it does not prove production offline behavior or production permission posture.
 
 ## Documentation
 

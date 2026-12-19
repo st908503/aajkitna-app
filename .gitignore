@@ -18,6 +18,7 @@ node_modules/
 .expo/
 dist/
 coverage/
+android/
 android/.gradle/
 android/app/build/
 *.apk
