@@ -1,7 +1,7 @@
 # AajKitna — 90-Day Android Release Roadmap & Progress Tracker
 
 **Working name:** AajKitna (name/trademark/domain verification pending)
-**Status:** Days 0–3 verified. The tracker remains authoritative for Days 1–90.
+**Status:** Days 0–3 verified; Day 4 implemented pending product-manager review. The tracker remains authoritative for Days 1–90.
 **Target:** Day 90 public Android release, conditional on security gates, tester eligibility and Google Play review. Start date is not yet agreed. Day 0 is planning; Days 1–90 are relative calendar days.
 **Capacity:** One developer, approximately 15–20 hours/week (2–3 hours/day on average); normal work commitments, ChatGPT Plus/Codex usage limits, and external approvals can delay this plan. Treat days as deliverables, not hard deadlines.
 
@@ -35,9 +35,9 @@ Plan for 90 days, with 14–30 additional calendar days if approval or remediati
 
 Statuses: **Not started**, **In progress**, **Implemented — unverified**, **Verified**, **Blocked**, **Deferred (approved)**. For every day, record actual date, owner, commit, PR if any, tests (command + observed result), device checks, security issues, and blockers. A status of Verified requires acceptance evidence; release-dependent days require observed Play Console evidence. Never infer tests passed or approvals granted.
 
-| Completed and verified | In progress | Blocked | Remaining | Verified daily milestones |
-|---:|---:|---:|---:|---:|
-| 4 | 0 | 0 | 87 | 4/91 (4.4%) |
+| Completed and verified | Implemented — unverified | In progress | Blocked | Remaining | Verified daily milestones |
+|---:|---:|---:|---:|---:|---:|
+| 4 | 1 | 0 | 0 | 86 | 4/91 (4.4%) |
 
 ## Daily milestone tracker
 
@@ -47,7 +47,7 @@ Statuses: **Not started**, **In progress**, **Implemented — unverified**, **Ve
 | 1 | Repository and conventions | Initialize Git if necessary; create AGENTS.md, PLANS.md, ROADMAP.md, PROGRESS.md, HANDOFF.md; document approved scope. | Verified | 2026-12-19 IST — documentation-only foundation accepted by product-manager review; all 12 Day 1 acceptance criteria verified. |
 | 2 | Expo + TypeScript | Create project; verify pinned compatible packages, strict TS and Android target API requirement. | Verified | 2026-12-19 IST — product-manager review accepted all 15 Day 2 acceptance criteria for the approved foundation scope. Open SEC-001, ENV-001, LIC-001 and AND-001 risks remain tracked. |
 | 3 | Build environment | Run app on a real device; establish Android development build, build commands and debug/release separation. | Verified | 2026-12-19 IST — product-manager review accepted all 15 revised Day 3 acceptance criteria: independent runtime, CNG debug build/APK evidence, environment remediation and approved existing-emulator smoke evidence. Emulator evidence is not physical-device or production verification. |
-| 4 | Design system | Tokens, typography, responsive spacing, dark theme, reusable controls; accessibility baseline. | Not started | — |
+| 4 | Design system | Tokens, typography, responsive spacing, dark theme, reusable controls; accessibility baseline. | Implemented — unverified | 2026-12-19 IST — native token/component foundation, Expo-managed safe-area/system-appearance support, CNG debug APK rebuild, APK permission comparison, and existing-emulator checks completed. Product-manager review pending. TalkBack testing remains unverified. |
 | 5 | Navigation and store setup | Navigation skeleton and demo data; begin Play developer account verification, recruit 15–20 testers. | Not started | — |
 | 6 | Data model and threat model | ADR for money/date model, ledger invariants, data flow, assets, threats, mitigations and privacy. | Not started | — |
 | 7 | CI and test harness | Lint, typecheck, unit tests, component tests and CI; record actual outputs. | Not started | — |

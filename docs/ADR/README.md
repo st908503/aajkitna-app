@@ -46,4 +46,4 @@ List actual tests, inspections, commands, results and residual risks. Do not fab
 
 ## Deferred decision register
 
-No ADR has been accepted at Day 1. SQLCipher implementation, Expo SDK version, Android minimum version, backup encryption design and authentication/app-lock policy remain deferred.
+ADR-0001 (Expo SDK foundation), ADR-0002 (Android CNG development builds), and ADR-0003 (native design-system foundation) are accepted for their bounded milestones. SQLCipher implementation, backup encryption design, and authentication/app-lock policy remain deferred.

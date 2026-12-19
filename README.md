@@ -4,7 +4,7 @@ AajKitna is an Android-first, offline-first personal finance planning applicatio
 
 ## Project status
 
-Day 3 local Android development-build foundation is implemented pending review. The project contains only a minimal technical welcome screen; it does not contain financial data, business logic, navigation, persistence, analytics, or backend integration.
+Days 0–3 are verified. Day 4 establishes a temporary, native design-system showcase; it does not contain financial data, business logic, navigation, persistence, analytics, or backend integration.
 
 ## Development runtime
 
@@ -25,6 +25,17 @@ npx expo start --dev-client
 The generated `android/` directory and its artifacts are intentionally ignored under Expo Continuous Native Generation. Re-run prebuild when native dependencies or app configuration change; do not manually edit generated native files without an approved exception.
 
 The existing authorised emulator was used for the Day 3 development-build smoke test; do not create or use an additional emulator. Physical-device verification is deferred (approved) to Day 8. The Day 3 debug APK is not production-signed and may rely on Metro; it does not prove production offline behavior or production permission posture.
+
+Day 4 adds Expo-managed safe-area support and System UI appearance support. After a native dependency or `app.json` change, regenerate and rebuild the ignored Android project before installing the development build:
+
+```sh
+export PATH="/opt/homebrew/opt/node@24/bin:$PATH"
+npx expo prebuild --platform android --no-install
+(cd android && ./gradlew assembleDebug)
+npx expo run:android --device
+```
+
+See [the design-system foundation](docs/DESIGN_SYSTEM.md) and ADR-0003 for tokens, component contracts, and accessibility constraints.
 
 ## Documentation
 

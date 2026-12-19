@@ -4,6 +4,7 @@
     "slug": "aajkitna",
     "version": "0.0.1",
     "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
     "android": {
       "package": "com.aajkitna.dev"
     }
