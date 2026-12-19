@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "AajKitna",
+    "slug": "aajkitna",
+    "version": "0.0.1",
+    "orientation": "portrait",
+    "android": {
+      "package": "com.aajkitna.dev"
+    }
+  }
+}

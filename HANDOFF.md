@@ -1,20 +1,20 @@
-# AajKitna — Day 1 Handoff
+# AajKitna — Day 2 Handoff
 
-- Day and date: Day 1 — 2026-12-19 IST
+- Day and date: Day 2 — 2026-12-19 IST
 - Repository path: `/Users/caspersky/aajkitna-app`
 - Git branch: `main`
-- Git commit or final commit evidence: Day 1 closeout commit prepared after this handoff update; final hash is intentionally reported outside the commit.
-- Milestone status: Verified
-- Approved scope: Documentation-only repository foundation; no application code, dependencies, external services, accounts, remote repository, or deployment.
-- Completed deliverables: Required documentation foundation, persistent engineering/security/finance conventions, PRD v0.2 record, ADR template, appropriate `.gitignore`, and preserved authoritative roadmap with evidence-based Day 0/Day 1 annotations.
-- Files created or changed: `README.md`, `AGENTS.md`, `PLANS.md`, `ROADMAP.md`, `PROGRESS.md`, `HANDOFF.md`, `.gitignore`, `docs/PRD.md`, `docs/ADR/README.md`.
-- Architecture decisions: No implementation architecture selected. Encryption implementation, Expo SDK, Android minimum version, backup encryption, and app-lock policy remain deferred.
-- Acceptance criteria results: All 12 Day 1 acceptance criteria accepted by the product-manager review. Required files are present; roadmap milestone numbering/release gates are preserved; approved decisions and financial/security rules are documented; unverified claims/deferred choices are labeled; and no application code, dependency manifests, remote setup, services, accounts, purchases or deployment were introduced.
-- Verification commands and actual results: `git rev-parse --is-inside-work-tree` returned `true`; `git branch --show-current` returned `main`; `git status --short` was clean; `git diff --check` and `git diff --cached --check` exited successfully with no whitespace errors; `git ls-files` listed only the nine approved Day 1 documentation/ignore files; `git log -1 --oneline` confirmed the initial local commit. Required-file existence check passed. Non-Git project-file inventory contained only the same nine files. Secret-pattern review found no credential pattern or financial data. The final hash is intentionally reported outside this commit.
-- Financial engineering checks: Documentation records integer-paise, cash/expected-income separation, credit-limit exclusion, commitment states, no double-counting, protected savings, non-mutating simulations, stale-data signaling and non-guarantee rules. No financial engine exists.
-- Security and privacy checks: No application data, dependency manifests or credentials were introduced. Documentation requires OWASP MASVS-aligned controls, device-backed key management, encryption, parameterized queries, synthetic data and minimal permissions. No claim of certification or production readiness is made.
-- Deferred decisions: Primary validation checkpoint Day 5; name/trademark clearance; pricing validation; encryption and platform choices above.
-- Known issues and blockers: The Day 5 product-validation checkpoint must be reconciled with the existing Day 5 navigation/store milestone when that milestone is proposed; no conflict is resolved by this Day 1 work.
-- Remaining work: Day 1 is closed. Await explicit authorization before planning or starting Day 2; all deferred and pending decisions remain unchanged.
-- Proposed next milestone: Day 2 only after explicit authorization.
-- Roadmap updates: Preserve the supplied 90-day roadmap; record Day 0 verification and the approved Day 5 validation checkpoint without changing milestone numbering or release gates.
+- Git commit or final commit evidence: Day 2 commit pending after final review; final hash will be reported outside the commit.
+- Milestone status: Implemented — unverified
+- Approved scope: Minimal Expo SDK 58 blank TypeScript foundation, project-local npm dependencies, strict type checking, technical welcome screen, SDK/runtime ADR and verification documentation only.
+- Completed deliverables: Expo SDK 58 blank TypeScript app foundation; preserved `index.ts` entry point; minimal welcome screen; strict `tsconfig.json`; project-local Node 24 marker; npm lockfile; Android metadata; and SDK/runtime ADR.
+- Files created or changed: `.nvmrc`, `package.json`, `package-lock.json`, `app.json`, `tsconfig.json`, `index.ts`, `App.tsx`, `README.md`, `ROADMAP.md`, `PROGRESS.md`, `HANDOFF.md`, `docs/ADR/0001-expo-sdk-58-foundation.md`.
+- Architecture decisions: ADR-0001 selects stable Expo SDK 58.1.4 with the SDK-58 blank TypeScript template and Node 24.24.0. SQLCipher, encrypted storage, key management, Android native compilation, backup encryption and app lock remain deferred.
+- Acceptance criteria results: Minimal SDK-58 app metadata and entry point are valid; strict type check passes; online Expo dependency validation and Expo Doctor pass; Android JavaScript export succeeds. Native Android compilation/APK verification, device testing, unit tests and Day 3 work were not performed.
+- Verification commands and actual results: Project Node `v24.24.0`; npm `11.8.0`; `npm ls --depth=0` resolved Expo `58.1.4`, React `19.3.0`, React Native `0.88.2`, expo-status-bar `58.0.6`, TypeScript `6.0.3`, and @types/react `19.3.4`; `npm run typecheck` passed; `npx expo install --check` reported dependencies up to date; `npx expo-doctor` passed 20/20 checks; `npx expo config --type public` reported the expected name, slug, version and Android development package; `npx expo export --platform android --output-dir dist` bundled successfully. `npm audit` and `npm audit --omit=dev` each reported three moderate transitive findings; see Security and privacy checks.
+- Financial engineering checks: No financial engine, data model, financial records or simulations were introduced. Existing invariants remain unchanged.
+- Security and privacy checks: No credentials, encryption keys, financial data, analytics, crash reporting, backend, permissions, bank/SMS/contact access or cloud build were introduced. `node_modules`, `.expo` and `dist` are ignored. Both audits report three moderate transitive findings: minimatch glob amplification through `@expo/fingerprint` and `expo`; the offered remediation would downgrade to Expo SDK 52 and is not appropriate. No `npm audit fix` command was run.
+- Deferred decisions: Primary validation checkpoint Day 5; name/trademark clearance; pricing validation; SQLCipher/encryption/key management; backup; authentication/app lock; Redux; Expo Router; native Android compilation; final Android build-target verification.
+- Known issues and blockers: Node 24.24.0 is supplied by the installed ChatGPT application rather than an installed version manager; `.nvmrc` records the required runtime, but project users need a Node 24 provider. Three moderate npm audit findings remain unresolved pending a compatible SDK 58 upstream remediation. Expo metadata documents Android configuration but does not prove native build output; Day 3 owns that verification.
+- Remaining work: Obtain product-manager review of Day 2. Do not start Day 3 without explicit authorization.
+- Proposed next milestone: Day 3 — build environment, only after explicit authorization.
+- Roadmap updates: Day 2 is Implemented — unverified. Verified progress remains 2/91 (2.2%); Days 3–90 remain Not started.

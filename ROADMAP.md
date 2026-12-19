@@ -45,7 +45,7 @@ Statuses: **Not started**, **In progress**, **Implemented — unverified**, **Ve
 |---:|---|---|---|---|
 | 0 | Product discovery and approval | Approve working name, PRD, scope, release gates, target audience and budget; document competitor feedback; no implementation. | Verified | 2026-12-19 IST — PRD v0.2/product strategy approved; primary validation deferred to Day 5; no implementation. |
 | 1 | Repository and conventions | Initialize Git if necessary; create AGENTS.md, PLANS.md, ROADMAP.md, PROGRESS.md, HANDOFF.md; document approved scope. | Verified | 2026-12-19 IST — documentation-only foundation accepted by product-manager review; all 12 Day 1 acceptance criteria verified. |
-| 2 | Expo + TypeScript | Create project; verify pinned compatible packages, strict TS and Android target API requirement. | Not started | — |
+| 2 | Expo + TypeScript | Create project; verify pinned compatible packages, strict TS and Android target API requirement. | Implemented — unverified | 2026-12-19 IST — SDK 58 blank TypeScript foundation, strict type check, Expo compatibility/config checks and Android JavaScript export completed; pending product-manager review. |
 | 3 | Build environment | Run app on a real device; establish Android development build, build commands and debug/release separation. | Not started | — |
 | 4 | Design system | Tokens, typography, responsive spacing, dark theme, reusable controls; accessibility baseline. | Not started | — |
 | 5 | Navigation and store setup | Navigation skeleton and demo data; begin Play developer account verification, recruit 15–20 testers. | Not started | — |

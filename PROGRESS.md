@@ -9,7 +9,8 @@ Status vocabulary: **Not started**, **In progress**, **Implemented — unverifie
 | Formal name and trademark clearance | Not started | — | Working name AajKitna only; trademark and domain availability are unverified. |
 | Pricing and willingness to pay | Not started | — | ₹199/₹399 one-time Pro prices are unverified commercial hypotheses, not forecasts. |
 | Day 1 — repository and conventions | Verified | 2026-12-19 IST | Product-manager review accepted all 12 Day 1 acceptance criteria. Documentation-only repository foundation and verification evidence confirmed. |
-| Days 2–90 | Not started | — | No application code, dependencies, accounts, services, or deployments are authorized by Day 1. |
+| Day 2 — Expo + TypeScript | Implemented — unverified | 2026-12-19 IST | Expo SDK 58 blank TypeScript foundation completed with Node 24.24.0, strict type check, Expo compatibility/config checks and Android JavaScript export. Pending product-manager review. Native Android compilation remains deferred to Day 3. |
+| Days 3–90 | Not started | — | No Day 3 or later work is authorized. |
 
 ## Current blockers and deferred decisions
 
